@@ -95,26 +95,13 @@ Student-Management-System/
 
 ---
 
-## 🖼️ Screenshots
 
-*(Add screenshots here for better presentation)*
-
-Example:
-
-* Login Screen
-* Dashboard
-* Student Management Interface
 
 ---
 
 ## 🎥 Demo Video
 
-*(Add your demo video link here)*
-Example:
-
-```text
-https://youtube.com/your-demo-link
-```
+(https://github.com/AvaMike-2002/Student-Management-System/commit/869d2ac381237879b36eb8df914ec2a148182639)
 
 ---
 
